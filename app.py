@@ -6,8 +6,8 @@ from datetime import datetime, timezone, timedelta
 JST = timezone(timedelta(hours=9))
 
 # --- Streamlit Secrets から取得 ---
-url = st.secrets["https://vailqrxbktsywqrvnrlo.supabase.co"]
-key = st.secrets["eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZhaWxxcnhia3RzeXdxcnZucmxvIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTQ3NDIyMTEsImV4cCI6MjA3MDMxODIxMX0.BNJ6HpuUTQxdZCK6XBGTTJL1eOtWkL0WrTIcLg--9L8"]
+url = st.secrets["SUPABASE_URL"]
+key = st.secrets["SUPABASE_KEY"]
 supabase = create_client(url, key)
 
 st.title("受付フォーム")
